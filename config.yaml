@@ -1,0 +1,21 @@
+milvus:
+  host: 192.168.1.25
+  port: 19530
+  collection_name: customer_service
+
+embeddings:
+  model_name: shibing624/text2vec-base-chinese
+  model_kwargs:
+    device: cpu
+  encode_kwargs:
+    normalize_embeddings: true
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  reload: true
+  debug_mode: false
+
+file_processing:
+  chunk_size: 500
+  chunk_overlap: 50
